@@ -7,7 +7,7 @@
 
 ### Co-Founder @ OMX Labs & kkkhane | Agentic Engineer | Full Stack & Mobile Developer | UI/UX Specialist
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1000&color=61AFEF&center=true&vCenter=true&width=760&lines=Co-Founder+@+OMX+Labs+%26+kkkhane;Agentic+Engineer+directing+Claude+%26+Antigravity;Full+Stack+%26+Cross-Platform+Mobile+Developer+(Flutter);Building+Project+Malgadi+for+the+Nepal+Market;UI%2FUX+Design+Specialist+%26+System+Architect)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1000&color=61AFEF&center=true&vCenter=true&width=760&lines=Co-Founder+@+OMX+Labs+%26+kkkhane;National+Level+Hackathon+Winner+(LumbiniX);Semifinalist+%E2%80%94+ICT+Award+Nepal;React+Native+%2F+Expo+Go+%26+Flutter+Mobile+Developer;Agentic+Engineer+directing+Claude+%26+Antigravity)](https://git.io/typing-svg)
 
 <br/>
 
@@ -40,12 +40,13 @@
 ## About Me
 
 - **Identity**: **Binayak Gautam** — **Co-Founder** of **OMX Labs** & **[kkkhane](https://www.kkkhane.com)**, **Agentic Engineer**, **Full Stack Developer**, **Mobile App Developer**, and **UI/UX Specialist**.
+- **Awards & Recognition**: **National Level Hackathon Winner** at **LumbiniX** and **Semifinalist** at **ICT Award Nepal** — Nepal's biggest ICT award.
 - **Co-Founder @ OMX Labs & [kkkhane](https://www.kkkhane.com)**: Leading product engineering for **[kkkhane](https://www.kkkhane.com)** — a **modern Hotel & Restaurant Management System** with automated POS billing, real-time table management, and booking analytics live at **[www.kkkhane.com](https://www.kkkhane.com)**.
-- **[Project Malgadi](https://github.com/binayakgautam275/Project-malgadi)**: Building a cross-platform mobile application using **Flutter & Dart**, codenamed *Project Malgadi*, engineered for the **Nepal market**.
+- **Cross-Platform Products**: Building **Digital Mall (D-Mall)** (open virtual mall with custom seller storefronts), **SafeLink**, **[Sākṣī (Everest)](https://github.com/LumbiniX-Committee/Everest)**, and **[Project Malgadi](https://github.com/binayakgautam275/Project-malgadi)** using **React Native**, **Expo Go**, and **Flutter & Dart**.
 - **Agentic Engineering**: Practicing a disciplined software development approach where I direct semi-autonomous AI coding agents (**Claude**, **Antigravity**) that write, execute, test, and refine production-grade code at maximum speed.
 - **Cloud Infrastructure**: Architecting serverless backend pipelines and real-time database deployments leveraging **Supabase** (Auth, Realtime, Postgres) and **Vercel**.
-- **UI/UX Design**: Designing user interfaces, wireframes, design systems, and responsive layouts using **Figma**, Tailwind CSS, and Flutter.
-- **Core Engineering**: Cross-Platform mobile development with **Flutter/Dart** and backend microservices with **Node.js, TypeScript, PostgreSQL, and Supabase**.
+- **UI/UX Design**: Designing user interfaces, wireframes, design systems, and responsive layouts using **Figma**, Tailwind CSS, React Native, and Flutter.
+- **Core Engineering**: Cross-Platform mobile development with **React Native**, **Expo (Expo Go)**, and **Flutter/Dart**, alongside backend microservices with **Node.js, TypeScript, PostgreSQL, and Supabase**.
 
 <br/>
 
@@ -110,8 +111,10 @@
 
 <br/><br/>
 
-### UI/UX Design & Frontend
+### Mobile, UI/UX Design & Frontend
 <p align="center">
+  <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" />
+  <img src="https://img.shields.io/badge/Expo_Go-000020?style=for-the-badge&logo=expo&logoColor=white" alt="Expo Go" />
   <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
   <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
   <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" />
@@ -163,9 +166,15 @@
 
 <div align="center">
   <p align="center">
+    <img src="https://img.shields.io/badge/%F0%9F%8F%86_National_Level_Hackathon_Winner-LumbiniX-FFD700?style=for-the-badge" alt="LumbiniX National Level Hackathon Winner" />
+    <img src="https://img.shields.io/badge/%F0%9F%8F%85_ICT_Award_Nepal-Semifinalist-0EA5E9?style=for-the-badge" alt="ICT Award Nepal Semifinalist" />
     <img src="https://img.shields.io/badge/GitHub_Achievement-Pull_Shark_x2-00F0FF?style=for-the-badge&logo=github&logoColor=white" alt="Pull Shark Achievement" />
   </p>
 </div>
+
+- 🏆 **National Level Hackathon Winner — LumbiniX**: First-place winner at the **LumbiniX** National Level Hackathon.
+- 🏅 **Semifinalist — ICT Award Nepal**: Recognized as a **Semifinalist** at **ICT Award Nepal**, the biggest ICT award in Nepal.
+- 🦈 **GitHub Pull Shark (x2)**: Recognized on GitHub for merged pull requests across projects.
 
 <br/>
 
@@ -179,7 +188,12 @@
 | Project | Description | Tech Stack | Live Links |
 | :--- | :--- | :--- | :---: |
 | **[kkkahne](https://www.kkkhane.com)** | Modern Hotel & Restaurant Management System with automated POS billing, bookings & inventory. | `Flutter` `TypeScript` `NestJS` `Supabase` `PostgreSQL` | [Live Website](https://www.kkkhane.com) • [Code](https://github.com/binayakgautam275/kkkahne) |
+| **[Digital Mall (D-Mall)](https://github.com/binayakgautam275/dmall)** | Open virtual mall where shops—not isolated products—are primary destinations, featuring custom seller storefronts and fulfillment. | `React Native` `Expo Go` `TypeScript` `Supabase` `Zustand` | [Repository](https://github.com/binayakgautam275/dmall) |
+| **SafeLink** | Safety and secure-link platform built with a user-first experience. | — | — |
+| **[Sākṣī (Everest)](https://github.com/LumbiniX-Committee/Everest)** | Heritage-conservation and pilgrimage application for Lumbini, Nepal (LumbiniX National Hackathon & ICT Award Nepal project). | `React Native` `Expo Go` `TypeScript` `Supabase` `SQLite` | [Code](https://github.com/LumbiniX-Committee/Everest) |
+| **[Haven](https://github.com/binayakgautam275/Haven)** | AI-powered solution empowering women in abusive situations with discreet help, mental health support, and legal guidance (MongoDB AI Hackathon Winner). | — | [Live Website](https://haven-aws.framer.website/) • [Code](https://github.com/binayakgautam275/Haven) |
 | **[Project Malgadi](https://github.com/binayakgautam275/Project-malgadi)** | Mobile application engineered with Flutter & Dart for the Nepal market. | `Flutter` `Dart` `NestJS` `PostgreSQL` | [View Code](https://github.com/binayakgautam275/Project-malgadi) |
+| **[kk-kinmel](https://github.com/binayakgautam275/kk-kinmel)** | Web commerce storefront and marketplace experience. | `TypeScript` | [Live Website](https://the-house-silk.vercel.app) • [Code](https://github.com/binayakgautam275/kk-kinmel) |
 
 <br/>
 
