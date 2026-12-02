@@ -191,9 +191,7 @@
 | **[Digital Mall (D-Mall)](https://github.com/binayakgautam275/dmall)** | Open virtual mall where shops—not isolated products—are primary destinations, featuring custom seller storefronts and fulfillment. | `React Native` `Expo Go` `TypeScript` `Supabase` `Zustand` | [Repository](https://github.com/binayakgautam275/dmall) |
 | **SafeLink** | Safety and secure-link platform built with a user-first experience. | — | — |
 | **[Sākṣī (Everest)](https://github.com/LumbiniX-Committee/Everest)** | Heritage-conservation and pilgrimage application for Lumbini, Nepal (LumbiniX National Hackathon & ICT Award Nepal project). | `React Native` `Expo Go` `TypeScript` `Supabase` `SQLite` | [Code](https://github.com/LumbiniX-Committee/Everest) |
-| **[Haven](https://github.com/binayakgautam275/Haven)** | AI-powered solution empowering women in abusive situations with discreet help, mental health support, and legal guidance (MongoDB AI Hackathon Winner). | — | [Live Website](https://haven-aws.framer.website/) • [Code](https://github.com/binayakgautam275/Haven) |
 | **[Project Malgadi](https://github.com/binayakgautam275/Project-malgadi)** | Mobile application engineered with Flutter & Dart for the Nepal market. | `Flutter` `Dart` `NestJS` `PostgreSQL` | [View Code](https://github.com/binayakgautam275/Project-malgadi) |
-| **[kk-kinmel](https://github.com/binayakgautam275/kk-kinmel)** | Web commerce storefront and marketplace experience. | `TypeScript` | [Live Website](https://the-house-silk.vercel.app) • [Code](https://github.com/binayakgautam275/kk-kinmel) |
 
 <br/>
 
