@@ -5,9 +5,9 @@
 
 <br/>
 
-### Co-Founder @ OMX Labs & kkkhane | Agentic Engineer | Full Stack & Mobile Developer | UI/UX Specialist
+### Co-Founder @ kkkhane | Agentic Engineer | Full Stack & Mobile Developer | UI/UX Specialist
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1000&color=61AFEF&center=true&vCenter=true&width=760&lines=Co-Founder+@+OMX+Labs+%26+kkkhane;National+Level+Hackathon+Winner+(LumbiniX);Semifinalist+%E2%80%94+ICT+Award+Nepal;React+Native+%2F+Expo+Go+%26+Flutter+Mobile+Developer;Agentic+Engineer+directing+Claude+%26+Antigravity)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1000&color=61AFEF&center=true&vCenter=true&width=760&lines=Co-Founder+@+kkkhane;National+Level+Hackathon+Winner+(LumbiniX);Semifinalist+%E2%80%94+ICT+Award+Nepal;React+Native+%2F+Expo+Go+%26+Flutter+Mobile+Developer;Agentic+Engineer+directing+Claude+%26+Antigravity)](https://git.io/typing-svg)
 
 <br/>
 
@@ -39,9 +39,9 @@
 
 ## About Me
 
-- **Identity**: **Binayak Gautam** — **Co-Founder** of **OMX Labs** & **[kkkhane](https://www.kkkhane.com)**, **Agentic Engineer**, **Full Stack Developer**, **Mobile App Developer**, and **UI/UX Specialist**.
+- **Identity**: **Binayak Gautam** — **Co-Founder** of **[kkkhane](https://www.kkkhane.com)**, **Agentic Engineer**, **Full Stack Developer**, **Mobile App Developer**, and **UI/UX Specialist**.
 - **Awards & Recognition**: **National Level Hackathon Winner** at **LumbiniX** and **Semifinalist** at **ICT Award Nepal** — Nepal's biggest ICT award.
-- **Co-Founder @ OMX Labs & [kkkhane](https://www.kkkhane.com)**: Leading product engineering for **[kkkhane](https://www.kkkhane.com)** — a **modern Hotel & Restaurant Management System** with automated POS billing, real-time table management, and booking analytics live at **[www.kkkhane.com](https://www.kkkhane.com)**.
+- **Co-Founder @ [kkkhane](https://www.kkkhane.com)**: Leading product engineering for **[kkkhane](https://www.kkkhane.com)** — a **modern Hotel & Restaurant Management System** with automated POS billing, real-time table management, and booking analytics live at **[www.kkkhane.com](https://www.kkkhane.com)**.
 - **Cross-Platform Products**: Building **Digital Mall (D-Mall)** (open virtual mall with custom seller storefronts), **SafeLink**, **[Sākṣī (Everest)](https://github.com/LumbiniX-Committee/Everest)**, and **[Project Malgadi](https://github.com/binayakgautam275/Project-malgadi)** using **React Native**, **Expo Go**, and **Flutter & Dart**.
 - **Agentic Engineering**: Practicing a disciplined software development approach where I direct semi-autonomous AI coding agents (**Claude**, **Antigravity**) that write, execute, test, and refine production-grade code at maximum speed.
 - **Cloud Infrastructure**: Architecting serverless backend pipelines and real-time database deployments leveraging **Supabase** (Auth, Realtime, Postgres) and **Vercel**.
